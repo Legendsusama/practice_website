@@ -1,0 +1,765 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+
+    <section class="upper-bar d-none d-sm-block">
+        <div class="container">
+            <div class="row justify-content-between">
+                <div class="col d-flex justify-content-between px-2 py-3">
+
+                    <div class="d-flex contact-icons align-items-center gap-4">
+                        <div class="d-flex align-items-center">
+                            <img src="./assets/phone-icon.svg" alt="" srcset="">
+                            <span>+1 836 483 384</span>
+                        </div>
+
+                        <div class="d-flex align-items-center">
+                            <img src="./assets/email-icon.svg" alt="" srcset="">
+                            <span>info@travel.com</span>
+                        </div>
+                    </div>
+
+                    <div class="social-icons d-flex gap-3 align-items-center">
+                        <img class="" width="40"  src="./assets/facebook-icon.svg" alt="" srcset="">
+                        <img class="" width="40"  src="./assets/instagram-icon.svg" alt="" srcset="">
+                        <img class="" width="40"  src="./assets/twitter-icon.svg" alt="" srcset="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="./assets/logo.svg" alt="">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-3">
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="#">Home</a>
+                </li>
+                
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Services</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Destination</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">About Us</a>
+                </li>
+            </ul>
+
+
+            <div class="d-flex align-items-center gap-3">
+                <div class="dropdown">
+                    <a class="btn btn-outline dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        <img src="./assets/american_flag.svg" alt=""> Eng
+                    </a>
+
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Action</a></li>
+                        <li><a class="dropdown-item" href="#">Another action</a></li>
+                        <li><a class="dropdown-item" href="#">Something else here</a></li>
+                    </ul>
+                </div>
+                <span class="login-link">
+                    <a href="">Login</a>
+                </span>
+
+                <button class="btn btn-black">
+                    Sign Up
+                </button>
+            </div>
+
+            </div>
+        </div>
+    </nav>
+
+    <section class="header_section">
+        <div class="container">
+            <div class="row gap-5 gap-lg-0">
+                <div class="col-lg-5">
+                    <div class="content">
+                        <h2 class="header_heading">Are you looking for an advanced Medical The Treatment Abroad ?</h2>
+                        <p>We ensure that you receive quality treatment<br>and medical care from best providers!</p>
+                    </div>
+                    <div class="feed_back">
+
+                        <div class="d-flex justify-content-between">
+                            <h3>Happy Clients Reviews...</h3>
+                            <img src="./assets/review_star.svg" alt="">
+                        </div>
+
+                        <div class="img_wrappers d-flex">
+                            <div class="single_img">
+                                <img src="./assets/person_img.svg" alt="">
+                            </div>
+                            <div class="single_img">
+                                <img src="./assets/person_img.svg" alt="">
+                            </div>
+                            <div class="single_img">
+                                <img src="./assets/person_img.svg" alt="">
+                            </div>
+                                <div class="single_img">
+                                <img src="./assets/person_img.svg" alt="">
+                            </div>
+                                <div class="single_img">
+                                <img src="./assets/person_img.svg" alt="">
+                            </div>
+                            <div class="single_img">
+                                <img src="./assets/person_img.svg" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <img src="./assets/header_image.svg" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="search-bar-section">
+        <div class="container-lg">
+            <div class="row">
+                <div class="col-12">
+                    <div class="search-bar_content-wrapper">
+                        <div class="search-bar">
+                            <div class="row g-0 p-0">
+                                <div class="col-4 d-flex align-items-center">
+                                    <div class="destination">
+                                        <img src="./assets/location.svg" alt="">
+                                        <div class="content-wrapper">
+                                            <h3 class="m-0">Destination</h3>
+                                            <div class="dropdown">
+                                                <a class="btn btn-outline dropdown-toggle p-0" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                                    Enter Keywords
+                                                </a>
+
+                                                <ul class="dropdown-menu">
+                                                    <li><a class="dropdown-item" href="#">Action</a></li>
+                                                    <li><a class="dropdown-item" href="#">Another action</a></li>
+                                                    <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-4 d-flex align-items-center justify-content-center">
+                                    <div class="procedure">
+                                        <img src="./assets/search.svg" alt="" srcset="">
+                                        <div class="content-wrapper">
+                                            <h3 class="m-0">Procedures</h3>
+                                            <div class="dropdown">
+                                                <a class="btn btn-outline dropdown-toggle p-0" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                                    Enter Keywords
+                                                </a>
+
+                                                <ul class="dropdown-menu">
+                                                    <li><a class="dropdown-item" href="#">Action</a></li>
+                                                    <li><a class="dropdown-item" href="#">Another action</a></li>
+                                                    <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-4 p-0 d-flex align-items-center justify-content-end">
+                                    <button class="search-btn">
+                                        Search
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="welcome-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="content-div">
+                        <img src="./assets/welcome-section-background.svg" class="welcome-background" alt="">
+                        <div class="content-wrapper">
+                            <h2 class="heading-class">Welcome to, Online Medical Tourism</h2>
+                            <p>Health is our most treasured asset, and we believe it should be a privilege for all. As a committed medical travel facilitator, we wish to promote the highest quality healthcare on a global scale and guide patients towards the best treatment options available.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="why-choose-us-section">
+        <div class="container">
+            <div class="row">
+                <div class="col d-flex justify-content-center">
+                    <div class="text-wrapper">
+                        <h2 class="heading-class">Why choose Us ?</h2>
+                        <p>Commitment to Excellence in Every Treatment and Procedure</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-12">
+                    <div class="cards-row">
+                        <div class="single-card">
+                            <img src="./assets/profile.svg" alt="">
+                            <h4>EXPERT CONSULTATION</h4>
+                            <p>Don't worry about your flight, accommodation or ground transport. Our team will handle all of it on your behalf.</p>
+                        </div>
+
+                        <div class="single-card">
+                            <img src="./assets/hospital.svg" alt="">
+                            <h4>HOSPITAL SELECTION</h4>
+                            <p>Don't worry about your flight, accommodation or ground transport. Our team will handle all of it on your behalf.</p>
+                        </div>
+
+                        <div class="single-card">
+                            <img src="./assets/travel.svg" alt="">
+                            <h4>TRAVEL ASSISTANCE</h4>
+                            <p>Don't worry about your flight, accommodation or ground transport. Our team will handle all of it on your behalf.</p>
+                        </div>
+
+                        <div class="single-card">
+                            <img src="./assets/cost.svg" alt="">
+                            <h4>COST TRANSPARENCY</h4>
+                            <p>Don't worry about your flight, accommodation or ground transport. Our team will handle all of it on your behalf.</p>
+                        </div>
+
+                        <div class="single-card">
+                            <img src="./assets/hours.svg" alt="">
+                            <h4>24/7 SUPPORT</h4>
+                            <p>Don't worry about your flight, accommodation or ground transport. Our team will handle all of it on your behalf.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+
+
+    </section>
+
+    <section class="how-it-works-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 d-flex justify-content-center">
+                    <div class="text-center">
+                        <h2 class="heading-class">How it Works</h2>
+                        <p>From Start to Finish Your Journey Explained</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row justify-content-end">
+                <div class="col-lg-10">
+                    <div class="row">
+
+                        <div class="col-lg-3 col-md-6">
+                            <div class="custom-card d-flex flex-column">
+                                <img src="./assets/compare.svg" alt="">
+                                <h4>Search &<br>Compare</h4>
+
+                                <div class="circle">
+                                    <span>01</span>
+                                </div>
+
+                                <p>
+                                    Browse certified hospitals and top-rated doctors for your desired treatment. Compare treatment costs, hospital facilities, and patient reviews
+                                </p>
+
+                            </div>
+                        </div>
+
+                        <div class="col-lg-3 col-md-6">
+                            <div class="custom-card d-flex flex-column">
+                                <img src="./assets/hospital.svg" alt="">
+                                <h4>Book Your<br>Treatment</h4>
+
+                                <div class="circle">
+                                    <span>02</span>
+                                </div>
+
+                                <p>
+                                   Choose a consultation slot to discuss your case with a specialist. Select your preferred hospital and treatment package
+                                </p>
+
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6">
+                            <div class="custom-card d-flex flex-column">
+                                <img src="./assets/travel-n-stay.svg" alt="">
+                                <h4>Travel & Stay<br>Arrangements</h4>
+                                <div class="circle">
+                                    <span>03</span>
+                                </div>
+
+                                <p>
+                                    Get travel and accommodation assistance. Receive guidance on visa, flights, and local transport for a hassle-free experience.
+                                </p>
+
+                            </div>
+                        </div>
+
+                        <div class="col-lg-3 col-md-6">
+                            <div class="custom-card d-flex flex-column">
+                                <img src="./assets/receive-expert.svg" alt="">
+                                <h4>Receive Expert<br>Medical Care</h4>
+
+                                <div class="circle">
+                                    <span>04</span>
+                                </div>
+
+                                <p>
+                                    Arrive at the hospital and undergo your pre-treatment consultation.Receive high-quality treatment from expert doctors
+                                </p>
+
+                            </div>
+                        </div>
+
+                        <img class="doctor-tool" src="./assets/doctor-tool.svg" alt="">
+                        <img class="doctor-tool-second" src="./assets/doctor_second_part.svg" alt="">
+
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+    </section>
+
+
+    <section class="top-destination">
+        <div class="container">
+            <div class="row">
+                <div class="col d-flex justify-content-center">
+                    <div class="text-wrapper text-center">
+                        <h2 class="heading-class">Top Destinations  For Treatment</h2>
+                        <p>World-Class Medical Services Tailored for You </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="travel-card">
+                        <img src="./assets/mexico.svg" alt="">
+                        <div class="content-wrapper">
+                            <div class="card-title">
+                                <h4>MEXICO</h4>
+
+                                <div class="custom-badge">
+                                    <span>15 Hospital</span>
+                                </div>
+                            </div>
+
+                            <p>Abu Dhabi is the capital city of the United Arab Emirates and sits off the mainland on an island in the Persian Gulf.</p>
+
+                            <button class="explore-btn">
+                                Explore Now
+                                <img src="./assets/white-arrow.svg" class="btn-arrow" alt="">
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="travel-card">
+                        <img src="./assets/turkey.svg" alt="">
+                        <div class="content-wrapper">
+                            <div class="card-title">
+                                <h4>TURKEY</h4>
+                                <div class="custom-badge">
+                                    <span>15 Hospital</span>
+                                </div>
+                            </div>
+
+                            <p>Abu Dhabi is the capital city of the United Arab Emirates and sits off the mainland on an island in the Persian Gulf.</p>
+
+                            <button class="explore-btn">
+                                Explore Now
+                                <img src="./assets/white-arrow.svg" class="btn-arrow" alt="">
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="travel-card">
+                        <img src="./assets/australia.svg" alt="">
+                        <div class="content-wrapper">
+                            <div class="card-title">
+                                <h4>AUSTRALIA</h4>
+
+                                <div class="custom-badge">
+                                    <span>15 Hospital</span>
+                                </div>
+                            </div>
+
+                            <p>Abu Dhabi is the capital city of the United Arab Emirates and sits off the mainland on an island in the Persian Gulf.</p>
+
+                            <button class="explore-btn">
+                                Explore Now
+                                <img src="./assets/white-arrow.svg" class="btn-arrow" alt="">
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-12 d-flex justify-content-center">
+                    <button class="see-all-btn"> 
+                        <span>See All</span> <img src="./assets/white-bg-arrow.svg" alt="">
+                    </button>
+                </div>
+            </div>
+        </div>
+
+
+    </section>
+
+
+
+    <section class="procedure-section">
+        <div class="container">
+            <div class="row">
+                <div class="col d-flex justify-content-center">
+                    <div class="text-wrapper text-center">
+                        <h2 class="heading-class">Procedures</h2>
+                        <p>World-Class Medical Services Tailored for You</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-xl-3 col-lg-4 mb-4 col-md-6">
+                    <div class="procedure-card">
+                        <div class="most-popular">
+                            <div><span>●</span>Most Popular</div>
+                        </div>
+
+                        <div class="content-wrapper">
+                            <h3>Plastic Surgery</h3>
+
+                            <p>Lorem ipsum dolor sit amet consectetur. Sit ridiculus sit sit faucibus sagittis. Nisl suspendisse pretium ultricies neque. Sit blandit turpis molestie orci. Non hac lorem.
+                            </p>
+
+                            <div>
+                                <span>View All</span> >
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-xl-3 col-lg-4 mb-4 col-md-6">
+                    <div class="procedure-card">
+                        <div class="most-popular">
+                            <div><span>●</span>Most Popular</div>
+                        </div>
+
+                        <div class="content-wrapper">
+                            <h3>Plastic Surgery</h3>
+
+                            <p>Lorem ipsum dolor sit amet consectetur. Sit ridiculus sit sit faucibus sagittis. Nisl suspendisse pretium ultricies neque. Sit blandit turpis molestie orci. Non hac lorem.
+                            </p>
+
+                            <div>
+                                <span>View All</span> >
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-xl-3 col-lg-4 mb-4 col-md-6">
+                    <div class="procedure-card">
+                        <div class="most-popular">
+                            <div><span>●</span>Most Popular</div>
+                        </div>
+
+                        <div class="content-wrapper">
+                            <h3>Plastic Surgery</h3>
+
+                            <p>Lorem ipsum dolor sit amet consectetur. Sit ridiculus sit sit faucibus sagittis. Nisl suspendisse pretium ultricies neque. Sit blandit turpis molestie orci. Non hac lorem.
+                            </p>
+
+                            <div>
+                                <span>View All</span> >
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-xl-3 col-lg-4 mb-4 col-md-6">
+                    <div class="procedure-card">
+                        <div class="most-popular">
+                            <div><span>●</span>Most Popular</div>
+                        </div>
+
+                        <div class="content-wrapper">
+                            <h3>Plastic Surgery</h3>
+
+                            <p>Lorem ipsum dolor sit amet consectetur. Sit ridiculus sit sit faucibus sagittis. Nisl suspendisse pretium ultricies neque. Sit blandit turpis molestie orci. Non hac lorem.
+                            </p>
+
+                            <div>
+                                <span>View All</span> >
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-xl-3 col-lg-4 mb-4 col-md-6">
+                    <div class="procedure-card">
+                        <div class="most-popular">
+                            <div><span>●</span>Most Popular</div>
+                        </div>
+
+                        <div class="content-wrapper">
+                            <h3>Plastic Surgery</h3>
+
+                            <p>Lorem ipsum dolor sit amet consectetur. Sit ridiculus sit sit faucibus sagittis. Nisl suspendisse pretium ultricies neque. Sit blandit turpis molestie orci. Non hac lorem.
+                            </p>
+
+                            <div>
+                                <span>View All</span> >
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-xl-3 col-lg-4 mb-4 col-md-6">
+                    <div class="procedure-card">
+                        <div class="most-popular">
+                            <div><span>●</span>Most Popular</div>
+                        </div>
+
+                        <div class="content-wrapper">
+                            <h3>Plastic Surgery</h3>
+
+                            <p>Lorem ipsum dolor sit amet consectetur. Sit ridiculus sit sit faucibus sagittis. Nisl suspendisse pretium ultricies neque. Sit blandit turpis molestie orci. Non hac lorem.
+                            </p>
+
+                            <div>
+                                <span>View All</span> >
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-xl-3 col-lg-4 mb-4 col-md-6">
+                    <div class="procedure-card">
+                        <div class="most-popular">
+                            <div><span>●</span>Most Popular</div>
+                        </div>
+
+                        <div class="content-wrapper">
+                            <h3>Plastic Surgery</h3>
+
+                            <p>Lorem ipsum dolor sit amet consectetur. Sit ridiculus sit sit faucibus sagittis. Nisl suspendisse pretium ultricies neque. Sit blandit turpis molestie orci. Non hac lorem.
+                            </p>
+
+                            <div>
+                                <span>View All</span> >
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-xl-3 col-lg-4 mb-4 col-md-6">
+                    <div class="procedure-card">
+                        <div class="most-popular">
+                            <div><span>●</span>Most Popular</div>
+                        </div>
+
+                        <div class="content-wrapper">
+                            <h3>Plastic Surgery</h3>
+
+                            <p>Lorem ipsum dolor sit amet consectetur. Sit ridiculus sit sit faucibus sagittis. Nisl suspendisse pretium ultricies neque. Sit blandit turpis molestie orci. Non hac lorem.
+                            </p>
+
+                            <div>
+                                <span>View All</span> >
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+    </section>
+
+    <!-- <section class="custom-slider">
+        <div class="content-wrapper">
+
+            <div class="content">
+                <h4>Sapphire Hair Transplant</h4>
+                <div class="slider-wrapper">
+                    <div class="slide">
+                        <div class="img-box">
+                            <div class="img-wrapper">
+                                <img src="./assets/person1.png" alt="">
+                            </div>
+                            <div class="img-wrapper">
+                                <img src="./assets/person1.png" alt="">
+                            </div>
+                        </div>
+                        <div class="text-box">
+                            <span class="review-text">VALUBLE REVIEWS</span>
+                            <h3>What Patient<br>Have To Say</h3>
+                            <p>I am very satisfied. It’s a great feeling to feel hair again where there hasn’t been any for a long time I am very satisfied. It’s a great feeling to feel hair again where there hasn’t been any for a long time</p>
+                            <div class="author">
+                                <p>Chris Thomas</p>
+                                <span>Patient</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="box">
+            </div>
+        </div>
+    </section> -->
+
+    <section class="icons-bar">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="content-wrapper">
+                        <div class="icon-wrapper">
+                            <img src="./assets/earth-globe.svg" alt="">
+                            <span>23+</span>
+                            <p class="text-center">Top Rated<br>Countries</p>
+                        </div>
+
+                        <div class="icon-wrapper">
+                            <img src="./assets/medical-rank.svg" alt="">
+                            <span>23+</span>
+                            <p class="text-center">Medical Rank<br>Destination</p>
+                        </div>
+
+                        <div class="icon-wrapper">
+                            <img src="./assets/trusted-hospital.svg" alt="">
+                            <span>23+</span>
+                            <p class="text-center">Our Trusted<br>Hospital</p>
+                        </div>
+
+                        <div class="icon-wrapper">
+                            <img src="./assets/successfull-treatment.svg" alt="">
+                            <span>23+</span>
+                            <p class="text-center">Successful<br>Treatment</p>
+                        </div>
+
+                        <div class="icon-wrapper">
+                            <img src="./assets/happy-patient.svg" alt="">
+                            <span>23+</span>
+                            <p class="text-center">Happy<br>Patient</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="personalized-quote">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 d-flex justify-content-center">
+                    <div class="content-wrapper">
+                        <img src="./assets/chat-icon.svg" alt="">
+                        <h3>Get a Personalized Quote.</h3>
+                        <p>Ask it in the box below and our experts will provide an answer</p>
+                        <button>Chat With us</button>
+                        <img src="./assets/circle-icon.svg" class="first-circle" alt="">
+                        <img src="./assets/circle-icon.svg" class="second-circle" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="footer-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="content-wrapper">
+                        <div class="row">
+                            <div class="col-lg-3 col-sm-6">
+                                <div class="logo-wrapper">
+                                    <img src="./assets/logo.svg" alt="">
+                                </div>
+                                <p>Book your trip in minute, get full Control for much longer.</p>
+                            </div>
+                            <div class="col-lg-3 col-sm-6 d-lg-flex flex-lg-column align-items-lg-center">
+                                <div>
+                                    <h4>Company</h4>
+                                    <ul>
+                                        <li>Home</li>
+                                        <li>About</li>
+                                        <li>Destination</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-sm-6 d-lg-flex flex-lg-column align-items-lg-center">
+                                <div>
+                                    <h4>Procedures</h4>
+                                    <ul>
+                                        <li>Help/FAQ</li>
+                                        <li>Blog</li>
+                                        <li>Case Study</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-sm-6">
+                                <h4>Social Links</h4>
+                                <div class="icon-wrapper">
+                                    <img src="./assets/facebook-icon.svg" alt="">
+                                    <img src="./assets/instagram-icon.svg" alt="">
+                                    <img src="./assets/twitter-icon.svg" alt="">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-12">
+                    <div class="bottom-bar">
+                        <p>All rights reserved@Medical tourism.co</p>
+                        <p>Privacy Policy | Term & Conditions</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
